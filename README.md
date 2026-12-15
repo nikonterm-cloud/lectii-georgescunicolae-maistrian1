@@ -1,1 +1,0 @@
-# lectii-georgescunicolae-maistrian1
